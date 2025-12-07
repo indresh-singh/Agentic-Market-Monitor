@@ -1,0 +1,47 @@
+# Core LangGraph and LangChain
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-core>=0.3.0
+openai>=1.40.0
+
+# Data validation and settings
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Scheduling
+schedule>=1.2.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Optional: Web scraping (if implementing NSE scraper)
+beautifulsoup4>=4.12.0
+selenium>=4.15.0
+
+# Optional: Stock data APIs
+yfinance>=0.2.32
+
+# Optional: Email services
+# Uncomment based on which service you use:
+# sib-api-v3-sdk>=7.6.0  # Brevo/SendinBlue
+# boto3>=1.34.0  # AWS SES
+
+# Optional: SMS/Push notifications
+# twilio>=8.10.0
+# firebase-admin>=6.2.0
+
+# Optional: Database (if implementing persistence)
+# sqlalchemy>=2.0.0
+# psycopg2-binary>=2.9.0  # PostgreSQL
+# alembic>=1.12.0  # Database migrations
+
+# Development dependencies (optional)
+# pytest>=7.4.0
+# pytest-asyncio>=0.21.0
+# black>=23.0.0
+# ruff>=0.1.0
+vllm
